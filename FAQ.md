@@ -4,7 +4,7 @@
 
 ---
 ##### 1) What kind of images should I upload?
-For best results, upload JPG images that are around 2000 pixels wide or tall.  The file size of each image should not exceed 1MB in size.
+For best results, upload JPG images that are at least 2000 pixels wide or tall.  The file size of each image should not exceed 1MB in size.
 <br><br>
 
 ---
