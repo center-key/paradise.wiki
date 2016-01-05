@@ -9,6 +9,6 @@ For best results, upload JPG images that are around 2000 pixels wide or tall.  T
 
 ---
 ##### 2) What if my question is not on this FAQ list?
-That's easy... just post your question at:<br>
+Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
 <br><br>
