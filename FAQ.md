@@ -1,6 +1,6 @@
 <img align=right width=300 src="https://raw.githubusercontent.com/center-key/paradise/master/website/graphics/paradise-logo.png">
 ### Paradise PHP Photo Gallery
-##### Frequently Asked Questions (FAQ)
+##### Frequently Asked Questions
 
 ---
 ##### 1) What kind of images should I upload?
