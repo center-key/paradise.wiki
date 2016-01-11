@@ -18,7 +18,7 @@ For best results, upload JPG images that are at least 1,200 pixels wide or tall.
 ##### 3) Does each image have its own URL?
 **Yes.**  From the Gallery, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
-It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first result for:<br>
+It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first search result for:<br>
 https://www.google.com/search?q=christopher+pilafian+color+grid
 <br><br clear=both>
 
