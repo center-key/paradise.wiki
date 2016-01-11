@@ -10,13 +10,13 @@ For best results, upload JPG images that are at least 1,200 pixels wide or tall.
 ---
 <img align=right width=440 src="http://centerkey.com/paradise/graphics/faq-action-icons.png">
 ##### 2) Can images be rearranged or deleted?
-Yes.  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **deleted** buttons.
+**Yes.**  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **deleted** buttons.
 <br><br clear=both>
 
 ---
 <img align=right width=206 src="http://centerkey.com/paradise/graphics/faq-image-link.png">
 ##### 3) Does each image have its own URL?
-Yes.  From the Gallery, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
+**Yes.**  From the Gallery, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
 It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first result for:<br>
 https://www.google.com/search?q=christopher+pilafian+color+grid
@@ -24,7 +24,7 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 
 ---
 ##### 4) Is my password send over the internet in clear text?
-No.  The sign in page for the Administrator Console calculates a one-way encrypted* version of your password *before* submitting it to the server.  The server never sees your actual password; it sees something like <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>.  Your images are public, but your password most definitely should remain secret.<br>
+**No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>.  Your images are public, but your password remains a secret.<br>
 **SHA-256 seeded cryptographic hash*
 <br><br clear=both>
 
