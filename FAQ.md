@@ -24,8 +24,12 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 
 ---
 ##### 4) Is my password send over the internet in clear text?
-**No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>.  Your images are public, but your password remains a secret.<br>
-**SHA-256 seeded cryptographic hash*
+**No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
+<code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>
+
+Your images are public, but your password remains a secret.
+
+**Salted SHA-256 cryptographic hash*
 <br><br clear=both>
 
 ---
