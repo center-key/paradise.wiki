@@ -4,7 +4,7 @@
 
 ---
 ##### 1) What kind of images should I upload?
-For best results, upload JPG images that are at least 1,200 pixels wide or tall.  The file size of each image must be less then 2 MB in size.  Crop off any borders or frames, as Paradise automatically adds a border.
+For best results, upload JPG images that are at least 1,200 pixels wide or tall.  The file size of each image must be less then 2 MB in size.  Crop off any borders or frames as Paradise automatically adds a border.
 <br><br clear=both>
 
 ---
