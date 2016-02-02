@@ -10,7 +10,7 @@ For best results, upload JPG images that are at least 1,200 pixels wide or tall.
 ---
 <img align=right width=440 src="http://centerkey.com/paradise/graphics/faq-action-icons.png">
 ##### 2) Can images be rearranged or deleted?
-**Yes.**  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **deleted** buttons.
+**Yes.**  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **delete** buttons.
 <br><br clear=both>
 
 ---
