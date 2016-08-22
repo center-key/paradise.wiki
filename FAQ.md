@@ -32,8 +32,24 @@ Your images are public, but your password remains a secret.
 **Salted SHA-256 cryptographic hash*
 <br><br clear=both>
 
+
 ---
-##### 5) What if my question is not on this FAQ list?
+##### 5) How do I reset my password?
+If you forget your password, FTP into your server and delete the `accounts-db.json` file (note: this will remove all user accounts).  Paradise will automatically regenerate the file so you can re-enter new sign in credentials.
+
+The file is inside a folder named `secure-{CODE}` where `{CODE}` is a long number used to hide the folder for security reasons.
+
+Example path to accounts DB file:
+
+    gallery/~data~/secure-347179886533298346471351541/accounts-db.json
+
+Immediately after deleting `accounts-db.json`, visit:<br>http://example.com/gallery/console
+
+Replace `example.com` in the above link with your actual domain name.  You will be prompted to enter new sign in credentials.
+<br><br clear=both>
+
+---
+##### 6) What if my question is not on this FAQ list?
 Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
 <br><br clear=both>
