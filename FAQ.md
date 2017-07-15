@@ -1,5 +1,7 @@
-<img align=right width=200 src="https://raw.githubusercontent.com/center-key/paradise/master/website/graphics/paradise-logo.png">
+<img src=https://raw.githubusercontent.com/center-key/paradise/master/website/graphics/paradise-logo.png align=right width=200>
+
 ### Paradise PHP Photo Gallery
+
 ##### Frequently Asked Questions
 
 ---
@@ -8,13 +10,15 @@ For best results, upload JPG images that are at least 1,200 pixels wide or tall.
 <br><br clear=both>
 
 ---
-<img align=right width=440 src="http://centerkey.com/paradise/graphics/faq-action-icons.png">
+<img src=http://centerkey.com/paradise/graphics/faq-action-icons.png align=right width=440>
+
 ##### 2) Can images be rearranged or deleted?
 **Yes.**  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **delete** buttons.
 <br><br clear=both>
 
 ---
-<img align=right width=206 src="http://centerkey.com/paradise/graphics/faq-image-link.png">
+<img src=http://centerkey.com/paradise/graphics/faq-image-link.png align=right width=200>
+
 ##### 3) Does each image have its own URL?
 **Yes.**  From the Gallery, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
@@ -24,6 +28,7 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 
 ---
 ##### 4) Is my password send over the internet in clear text?
+
 **No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
 <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>
 
@@ -34,6 +39,7 @@ Your images are public, but your password remains a secret.
 
 
 ---
+
 ##### 5) How do I reset my password?
 If you forget your password, FTP into your server and delete the `accounts-db.json` file (note: this will remove all user accounts).  Paradise will automatically regenerate the file so you can re-enter new sign in credentials.
 
@@ -49,6 +55,7 @@ Replace `example.com` in the above link with your actual domain name.  You will 
 <br><br clear=both>
 
 ---
+
 ##### 6) What if my question is not on this FAQ list?
 Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
