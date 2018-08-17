@@ -1,4 +1,4 @@
-<img src=https://raw.githubusercontent.com/center-key/paradise/master/website/graphics/paradise-logo.png align=right width=200>
+<img src=http://centerkey.com/paradise/graphics/paradise-logo.svg align=right width=200>
 
 ### Paradise PHP Photo Gallery
 
