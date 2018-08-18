@@ -52,6 +52,8 @@ Example path to accounts DB file:
 Immediately after deleting `accounts-db.json`, visit:<br>http://example.com/gallery/console
 
 Replace `example.com` in the above link with your actual domain name.  You will be prompted to enter new sign in credentials.
+
+See: [Issue #20](https://github.com/center-key/paradise/issues/20)
 <br><br clear=both>
 
 ---
