@@ -1,1 +1,1 @@
-[centerkey.com/paradise](http://centerkey.com/paradise/)
+[centerkey.com/paradise](https://centerkey.com/paradise/)
