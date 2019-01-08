@@ -1,25 +1,24 @@
 <img src=http://centerkey.com/paradise/graphics/paradise-logo.svg align=right width=200>
 
-### Paradise PHP Photo Gallery
-
-##### Frequently Asked Questions
+# Paradise PHP Photo Gallery
+_Frequently Asked Questions_
 
 ---
-##### 1) What kind of images should I upload?
+### 1) What kind of images should I upload?
 For best results, upload JPG images that are at least 1,200 pixels wide or tall.  The file size of each image must be less then 2 MB in size.  Crop off any borders or frames as Paradise automatically adds a border.
 <br><br clear=both>
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-action-icons.png align=right width=440>
 
-##### 2) Can images be rearranged or deleted?
-**Yes.**  From the Administrator Console, place your pointer over the lower left-hand corner of any of the gray image boxes to reveal the **up**, **down**, and **delete** buttons.
+### 2) Can images be rearranged or deleted?
+**Yes.**  From the Administrator Console, the Image Portfolio section lists all the photos in your gallery.  Click the **up** and **down** arrows to change the order of the photos, and click the **X** button to delete the photo.
 <br><br clear=both>
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-image-link.png align=right width=200>
 
-##### 3) Does each image have its own URL?
+### 3) Does each image have its own URL?
 **Yes.**  From the Gallery, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
 It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first search result for:<br>
@@ -27,7 +26,13 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 <br><br clear=both>
 
 ---
-##### 4) Is my password send over the internet in clear text?
+### 4) How do I get to the Administrator Console?
+
+**Click.**  From your main gallery page, put your pointer over the very right end of the gray menu bar and click.
+<br><br clear=both>
+
+---
+### 5) Is my password send over the internet in clear text?
 
 **No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
 <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>
@@ -37,10 +42,8 @@ Your images are public, but your password remains a secret.
 **Salted SHA-256 cryptographic hash*
 <br><br clear=both>
 
-
 ---
-
-##### 5) How do I reset my password?
+### 6) How do I reset my password?
 If you forget your password, FTP into your server and delete the `accounts-db.json` file (note: this will remove all user accounts).  Paradise will automatically regenerate the file so you can re-enter new sign in credentials.
 
 The file is inside a folder named `secure-{CODE}` where `{CODE}` is a long number used to hide the folder for security reasons.
@@ -57,8 +60,7 @@ See: [Issue #20](https://github.com/center-key/paradise/issues/20)
 <br><br clear=both>
 
 ---
-
-##### 6) What if my question is not on this FAQ list?
+### 7) What if my question is not on this FAQ list?
 Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
 <br><br clear=both>
