@@ -5,38 +5,41 @@ _Frequently Asked Questions_
 
 ---
 ### 1) What kind of images should I upload?
-For best results, upload **JPG images** that are **at least 1,200 pixels** wide or tall.  The file size of each image must be less than 2 MB in size.  Crop off any borders or frames as **Paradise** automatically adds a border.
+**High resolution.**
+For best results, upload **JPG images** that are **at least 1,200 pixels** wide or tall.  However, the file size of each image must not exceed 2 MB.  Crop off any borders or frames as **Paradise** automatically adds its own borders.
 <br><br clear=both>
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-action-icons.png align=right width=440>
 
 ### 2) Can images be rearranged or deleted?
-**Yes.**  In the *Administrator Console* the *Image Portfolio* section lists all the photos in your gallery.  Click the **up** and **down** arrows to change the order of a photo, and click the **X** button to delete a photo.
+**Yes.**
+In the *Administrator Console* the *Image Portfolio* section lists all the photos in your gallery.  Click the **up** and **down** arrows to change the order of a photo, and click the **X** button to delete a photo.
 <br><br clear=both>
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-image-link.png align=right width=200>
 
 ### 3) Does each image have its own URL?
-**Yes.**  From the *Gallery* page, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
+**Yes.**
+From the *Gallery* page, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
 It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first search result for:<br>
 https://www.google.com/search?q=christopher+pilafian+color+grid
 <br><br clear=both>
 
 ---
-<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=400>
+<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=250>
 
 ### 4) How do I get to the Administrator Console?
-
-**Click.**  From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
+**Click.**
+From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
 <br><br clear=both>
 
 ---
 ### 5) Is my password send over the internet in clear text?
-
-**No.**  The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
+**No.**
+The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
 <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>
 
 Your images are public, but your password remains a secret.
