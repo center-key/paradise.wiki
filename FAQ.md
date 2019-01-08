@@ -26,7 +26,7 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 <br><br clear=both>
 
 ---
-<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=200>
+<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=400>
 
 ### 4) How do I get to the Administrator Console?
 
