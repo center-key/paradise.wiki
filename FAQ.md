@@ -6,7 +6,13 @@ _Frequently Asked Questions_
 ---
 ### 1) What kind of images should I upload?
 **High resolution.**
-For best results, upload **JPG images** that are **at least 1,200 pixels** wide or tall.  However, the file size of each image must not exceed 2 MB.  Crop off any borders or frames as **Paradise** automatically adds its own borders.
+
+For best results, upload **.jpg images** that are **at least 1,200 pixels** wide or tall.  However, the file size of each image must not exceed 2 MB.  Crop off any borders or frames as **Paradise** automatically adds its own borders.
+
+All Macs come with a convenient application call **Preview** that you can use to [crop images](https://youtu.be/hINSDj8-sPU) and save them in the .jpg format.  Just double-click an image to open it in **Preview**.
+
+**Preview** can also convert RAW images into .jpg files.&nbsp; Open and select multiple images in **Preview** and then choose:<br>
+_File_ &rarr; _Export Selected Images..._ &rarr; _Options_ &rarr; _Format: JPEG_
 <br><br clear=both>
 
 ---
@@ -14,6 +20,7 @@ For best results, upload **JPG images** that are **at least 1,200 pixels** wide 
 
 ### 2) Can images be rearranged or deleted?
 **Yes.**
+
 In the *Administrator Console* the *Image Portfolio* section lists all the photos in your gallery.  Click the **up** and **down** arrows to change the order of a photo, and click the **X** button to delete a photo.
 <br><br clear=both>
 
@@ -22,6 +29,7 @@ In the *Administrator Console* the *Image Portfolio* section lists all the photo
 
 ### 3) Does each image have its own URL?
 **Yes.**
+
 From the *Gallery* page, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
 
 It is a good idea to have captions and descriptions for each image so that search engines have text to index with the image.  For example, see the first search result for:<br>
@@ -33,12 +41,14 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 
 ### 4) How do I get to the Administrator Console?
 **Click.**
+
 From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
 <br><br clear=both>
 
 ---
 ### 5) Is my password send over the internet in clear text?
 **No.**
+
 The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
 <code>23e00b8641642a15657881ba1b1f8b8914a30ede651a57ac4589a4474ffae8fd</code>
 
