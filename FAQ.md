@@ -4,21 +4,36 @@
 _Frequently Asked Questions_
 
 ---
-### 1) What kind of images should I upload?
+### 1) How do I get to the Administrator Console?
+<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=left width=250>
+
+**Click.**
+
+From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
+<br><br clear=both>
+
+---
+### 2) What kind of images should I upload?
 **High resolution.**
 
 For best results, upload **.jpg images** that are **at least 1,200 pixels** wide or tall.  However, the file size of each image must not exceed 2 MB.  Crop off any borders or frames as **Paradise** automatically adds its own borders.
 
-All Macs come with a convenient application call **Preview** that you can use to [crop images](https://youtu.be/hINSDj8-sPU) and save them in the .jpg format.  Just double-click an image to open it in **Preview**.
+---
+<img src=http://centerkey.com/paradise/graphics/faq-export-to-jpg.png align=right width=300>
 
-**Preview** can also convert RAW images into .jpg files.&nbsp; Open and select multiple images in **Preview** and then choose:<br>
+### 3) How do I convert and edit my images?
+**Varies depending on your computer.**
+
+If you are on a Mac, you can use the built-in application called **Preview**.  All Macs come with **Preview**, and it can [crop images](https://youtu.be/hINSDj8-sPU), convert them to .jpg format, and adjust compression.  Just double-click an image to open it in **Preview**.
+
+To convert multiple RAW images into .jpg files, open and select the images in **Preview** and then choose:<br>
 _File_ &rarr; _Export Selected Images..._ &rarr; _Options_ &rarr; _Format: JPEG_
 <br><br clear=both>
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-action-icons.png align=right width=440>
 
-### 2) Can images be rearranged or deleted?
+### 4) Can images be rearranged or deleted?
 **Yes.**
 
 In the *Administrator Console* the *Image Portfolio* section lists all the photos in your gallery.  Click the **up** and **down** arrows to change the order of a photo, and click the **X** button to delete a photo.
@@ -27,7 +42,7 @@ In the *Administrator Console* the *Image Portfolio* section lists all the photo
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-image-link.png align=right width=200>
 
-### 3) Does each image have its own URL?
+### 5) Does each image have its own URL?
 **Yes.**
 
 From the *Gallery* page, place your pointer over the image caption to reveal the **link** icon, which takes you to the web page showcasing that specific image.
@@ -37,16 +52,7 @@ https://www.google.com/search?q=christopher+pilafian+color+grid
 <br><br clear=both>
 
 ---
-<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=250>
-
-### 4) How do I get to the Administrator Console?
-**Click.**
-
-From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
-<br><br clear=both>
-
----
-### 5) Is my password send over the internet in clear text?
+### 6) Is my password send over the internet in clear text?
 **No.**
 
 The sign in page for the Administrator Console performs a one-way encryption* of your password *before* submitting it to the server.  The server *never* sees your actual password.  It only sees a generated code like:<br>
@@ -58,7 +64,7 @@ Your images are public, but your password remains a secret.
 <br><br clear=both>
 
 ---
-### 6) How do I reset my password?
+### 7) How do I reset my password?
 The reset password feature is not ready yet ([issue #20](https://github.com/center-key/paradise/issues/20)).  So, if you forget your password, FTP into your server and delete the `accounts-db.json` file (note: this will remove all user accounts).  **Paradise** will automatically regenerate the file so you can re-enter new sign in credentials.
 
 The file is inside a folder named `secure-{CODE}` where `{CODE}` is a long number used to hide the folder for security reasons.
@@ -71,7 +77,7 @@ Immediately after deleting `accounts-db.json`, go to the *Administrator Console*
 <br><br clear=both>
 
 ---
-### 7) What if my question is not on this FAQ list?
+### 8) What if my question is not on this FAQ list?
 Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
 <br><br clear=both>
