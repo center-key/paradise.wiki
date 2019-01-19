@@ -3,10 +3,19 @@
 # Paradise PHP Photo Gallery
 _Frequently Asked Questions_
 
----
-### 1) How do I get to the Administrator Console?
-<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=left width=250>
+1. [How do I get to the Administrator Console?](#1-how-do-i-get-to-the-administrator-console)
+2. [What kind of images should I upload?](#2-what-kind-of-images-should-i-upload)
+3. [How do I convert and edit my images?](#3-how-do-i-convert-and-edit-my-images)
+4. [Can images be rearranged or deleted?](#4-can-images-be-rearranged-or-deleted)
+5. [Does each image have its own URL?](#5-does-each-image-have-its-own-url)
+6. [Is my password send over the internet in clear text?](#6-is-my-password-send-over-the-internet-in-clear-text)
+7. [How do I reset my password?](#7-how-do-i-reset-my-password)
+8. [What if my question is not on this FAQ list?](#8-what-if-my-question-is-not-on-this-faq-list)
 
+---
+<img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=250>
+
+### 1) How do I get to the Administrator Console?
 **Click.**
 
 From the *Gallery* page, place your pointer over the very far right end of the gray menu bar.  Click the tachometer icon to navigate to the *Administrator Console*.
@@ -78,6 +87,8 @@ Immediately after deleting `accounts-db.json`, go to the *Administrator Console*
 
 ---
 ### 8) What if my question is not on this FAQ list?
+**Submit an issue.**
+
 Just post your question as a **New issue** at:<br>
 https://github.com/center-key/paradise/issues
 <br><br clear=both>
