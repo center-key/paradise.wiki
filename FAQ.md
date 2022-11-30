@@ -10,7 +10,7 @@ _Frequently Asked Questions_
 5. [Does each image have its own URL?](#5-does-each-image-have-its-own-url)
 6. [Is my password send over the internet in clear text?](#6-is-my-password-send-over-the-internet-in-clear-text)
 7. [How do I reset my password?](#7-how-do-i-reset-my-password)
-8. [What does check permissions mean?](#8-check-permissions)
+8. [What does check permissions mean?](#8-what-does-check-permissions-mean)
 9. [What if my question is not on this FAQ list?](#9-what-if-my-question-is-not-on-this-faq-list)
 
 ---
