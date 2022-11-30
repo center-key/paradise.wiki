@@ -10,7 +10,8 @@ _Frequently Asked Questions_
 5. [Does each image have its own URL?](#5-does-each-image-have-its-own-url)
 6. [Is my password send over the internet in clear text?](#6-is-my-password-send-over-the-internet-in-clear-text)
 7. [How do I reset my password?](#7-how-do-i-reset-my-password)
-8. [What if my question is not on this FAQ list?](#8-what-if-my-question-is-not-on-this-faq-list)
+8. [What does check permissions mean?](#8-check-permissions)
+9. [What if my question is not on this FAQ list?](#9-what-if-my-question-is-not-on-this-faq-list)
 
 ---
 <img src=http://centerkey.com/paradise/graphics/faq-console-nav.png align=right width=250>
@@ -86,7 +87,18 @@ Immediately after deleting `accounts-db.json`, go to the *Administrator Console*
 <br><br clear=both>
 
 ---
-### 8) What if my question is not on this FAQ list?
+### 8) What does check permissions mean?
+If the folders and files in your web server document root do not have the correct permissions, you'll encounter the error:
+
+    Error initializing file, check permissions
+
+Paradise PHP is distributed in a zip file.  After unzipping the zip file, you need to use FTP to upload the files to your web server.  Using FTP is important because FTP should automatically set the correct permissions needed by your web server.  If you just use manual file copy, your personal user account will have permissions to the files but the web server will not.  Your web server runs as a user that is different than your personal user account.
+
+Either use FTP to upload the files to your web server or manually update all the folders and files in your web server document root to have read and write access for the web server user account.
+<br><br clear=both>
+
+---
+### 9) What if my question is not on this FAQ list?
 **Submit an issue.**
 
 Just post your question as a **New issue** at:<br>
